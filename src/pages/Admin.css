@@ -1,0 +1,30 @@
+.admin-container {
+  max-width: 1000px;
+}
+
+
+.appointment-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.appointment-card:hover {
+  transform: translateY(-5px);
+}
+
+.confirm-btn {
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+
+.confirm-btn:hover {
+  transform: scale(1.05);
+}
+
+.status-badge {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
